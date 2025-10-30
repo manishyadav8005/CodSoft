@@ -1,0 +1,91 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #f9fafb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    width: 320px;
+}
+
+#user-input {
+    width: 100%;
+    height: 70px;
+    border: none;
+    outline: none;
+    text-align: right;
+    font-size: 2rem;
+    color: #1e293b;
+    background: #f1f5f9;
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 20px;
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.keys {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+button {
+    height: 60px;
+    border: none;
+    border-radius: 12px;
+    font-size: 1.1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.numbers {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.numbers:hover {
+    background: #e2e8f0;
+}
+
+.symbols {
+    background: #e0f2fe;
+    color: #0369a1;
+}
+
+.symbols:hover {
+    background: #bae6fd;
+}
+
+.symbol-equal {
+    background: #2563eb;
+    color: #ffffff;
+    grid-column: span 1;
+    transition: background 0.2s ease;
+}
+
+.symbol-equal:hover {
+    background: #1d4ed8;
+}
+
+#delete {
+    font-size: 1.3rem;
+}
+
+button:active {
+    transform: scale(0.95);
+}
